@@ -254,7 +254,7 @@ ________________________________________________________________
 ________________________________________________________________
 ## **Summary of main principles**
 
-There are two long-lived dnaorg_scripts branches: `origin/master`, and `origin/develop`. All other branches
+There are two long-lived esl-fetch-cds branches: `origin/master`, and `origin/develop`. All other branches
 have limited lifetimes.
 
 `master` is stable.  Every commit object on `master` is a tagged
