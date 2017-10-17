@@ -131,8 +131,7 @@ that commit with the version number; then you also merge back to
 For example, here's the git flow for a esl-fetch-cds release, depending on
 Bio-Easel and easel. Suppose esl-fetch-cds is currently at 0.02, Bio-Easel is currently at
 0.05 and easel is currently at 0.43. Suppose we decide this release will be esl-fetch-cds 0.1, and it does not
-depend on any new features in Bio-Easel. Because esl-fetch-cds only depends on easel because Bio-Easel depends on easel, this means that there are not any new features in easel that esl-fetch-cds 0.1 depends on either, 
-so we can use the last stable release of both Bio-Easel and easel. These will be the heads of the master Bio-Easel and easel git repos (which is what you should be using unless you made changes in Bio-Easel). To proceed, we first go over to Bio-Easel and just make a tag:
+depend on any new features in Bio-Easel. esl-fetch-cds depends on Bio-Easel which itself depends on easel. Since there were no new features in Bio-Easel, it follows that there are not any new features in easel that esl-fetch-cds 0.1 depends on either, so we can use the last stable release of both Bio-Easel and easel. These will be the heads of the master Bio-Easel and easel git repos (which is what you should be using unless you made changes in Bio-Easel). To proceed, we first go over to Bio-Easel and just make a tag:
 
 ```bash
    $ cd Bio-Easel
@@ -205,7 +204,9 @@ When the release is ready we need to merge the easel and Bio-Easel release branc
    $ git push
 ```
 
-and finally, we do the same pattern on esl-fetch-cds itself (see above 'When you're finished merge the esl-fetch-cds release branch as follows')
+and finally, we do the same pattern on esl-fetch-cds itself (see above 'When you're finished merge the esl-fetch-cds release branch as follows').
+
+A third possible scenario is if the esl-fetch-cds release depends on new features in Bio-Easel, but those new features in Bio-Easel *do not* depend on new features in easel. In this case, follow the above steps starting at: "Alternatively, what if our new release depends on some new features...", but skip all steps that take place in the Bio-Easel/src/easel directory.
 
 Dependencies always have a tag for their own release (Bio-Easel-0.06), and may have additional tags for packages that depend on them (esl-fetch-cds 0.1 bundles Bio-Easel-0.06? Then there's a esl-fetch-cds-0.1 tag pointing to that Bio-Easel commit object).
 ________________________________________________________________
