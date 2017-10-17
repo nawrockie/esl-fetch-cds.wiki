@@ -139,7 +139,7 @@ depend on any new features in Bio-Easel. esl-fetch-cds depends on Bio-Easel whic
    $ git tag -a -m "Tags Bio-Easel 0.05 for esl-fetch-cds-0.1 release" esl-fetch-cds-0.1
    $ git push origin esl-fetch-cds-0.1
 ```
-We do not have to make a tag easel, it will already have a tag from when we made the Bio-Easel-0.5 release indicating the version that Bio-Easel-0.5 depends on. Then go over and make a new release from esl-fetch-cds's `develop` branch:
+We do not have to make a tag in easel, it will already have a tag from when we made the Bio-Easel-0.05 release indicating the version that Bio-Easel-0.5 depends on. Then go over and make a new release from esl-fetch-cds's `develop` branch:
 
 ```bash 
    $ cd esl-fetch-cds
