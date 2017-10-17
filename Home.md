@@ -164,7 +164,7 @@ When you're finished merge the esl-fetch-cds release branch as follows:
    $ git push origin --delete release-0.1 
 ```
 
-Alternatively, what if our new release depends on some new features in Bio-Easel that themselves depend on some new features in easel. In this case, we need to make a new esl-fetch-cds 0.1 release and a new Bio-Easel 0.06 release and easel-0.44 release. You'll want to check with Easel developers before doing this though. In particular you want to ask them if all code in the 'develop' branch is ready to be released. If all Easel developers respond that it's okay to proceed with the release:
+Alternatively, what if our new release depends on some new features in Bio-Easel that themselves depend on some new features in easel. In this case, we need to make a new esl-fetch-cds 0.1 release and a new Bio-Easel 0.06 release and easel-0.44 release. You'll want to check with Easel developers before doing this though. In particular you want to ask them if all code in the 'develop' branch is ready to be released. If all Easel developers respond that it's okay to proceed with the release: (A third possible scenario in which new features in Bio-Easel but not in easel are required is explained below.)
 
 ```bash
    $ cd Bio-Easel/src/easel
