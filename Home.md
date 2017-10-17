@@ -27,14 +27,14 @@ and then build easel and Bio-Easel, as follows:
 and to set up your environment, if you use bash shell, add the following to your ~/.bashrc file:
 
 ```bash
-export PERL5LIB="PATH-TO-BIO-EASEL:$PERL5LIB"
+export PERL5LIB="!PATH-TO-BIO-EASEL!/blib/lib:!PATH-TO-BIO-EASEL!/blib/arch:$PERL5LIB"
 ```
 or if you use C shell, to your ~/.cshrc file:
 
 ```bash
-setenv PERL5LIB "PATH-TO-BIO-EASEL:$PERL5LIB"
+setenv PERL5LIB "!PATH-TO-BIO-EASEL!/blib/lib:!PATH-TO-BIO-EASEL!/blib/arch:$PERL5LIB"
 ```
-With the actual path to Bio-Easel in place of "PATH-TO-BIO-EASEL".
+With the actual path to Bio-Easel in place of "!PATH-TO-BIO-EASEL!".
 
 Then, source one of those files with
 ```bash
